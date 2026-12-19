@@ -1,0 +1,90 @@
+chmod g+w file1.txt
+ls -l file1.txt
+chmod o-r file1.txt
+ls -l file1.txt
+chmod 755 file1.txt
+ls -l file1.txt
+chmod 644 file1.txt
+ls -l file1.txt
+chmod 600 file1.txt
+ls -l file1.txt
+chmod 200 file1.txt
+cat file1.txt
+chmod u+r file1.txt
+cat file1.txt
+chmod 444 file1.txt
+echo "New Line" >> file1.txt
+chmod u+w file1.txt
+echo "New Line" >> file1.txt
+cat file1.txt
+echo -e '#!/bin/bash\necho "Welcome to OS Lab"' > hello.sh
+chmod 644 hello.sh
+./hello.sh
+chmod u+x hello.sh
+./hello.sh
+whoami
+id
+ls -l file1.txt
+sudo chown root:root file1.txt
+sudo chown $USER:$(id -gn) file1.txt
+ls -l file1.txt
+sudo chown root:root file1.txt
+ls -l file1.txt
+sudo chown $USER:$(id -gn) file1.txt
+ls -l file1.txt
+umask
+original_umask=$(umask)
+umask 022
+touch sample1.txt
+mkdir Folder1
+ls -ld sample1.txt Folder1
+umask 077
+touch sample2.txt
+mkdir Folder2
+ls -ld sample2.txt Folder2
+umask "$original_umask"
+umask
+clear
+ps
+ps -e
+ps -ef
+ps aux
+top
+clear
+ps
+sleep 300 &
+ps
+kill 2783
+ps
+jobs
+sleep 300
+jobs
+bg %1
+jobs
+fg %1
+jobs
+ps
+mkdir -p Source
+touch Source/file1.txt Source/file2.txt Source/file3.txt Source/file4.csv
+ls Source
+cat > file_management.sh << 'EOF'
+#!/bin/bash
+mkdir -p Backup
+cp Source/*.txt Backup/
+echo "Text files copied to Backup folder"
+ls Backup
+echo "Total text files copied:"
+ls Backup/*.txt | wc -l
+EOF
+
+cat file_management.sh
+chmod +x file_management.sh
+./file_management.sh
+ls Backup
+ls /mnt/c/Users
+find /mnt/c/Users/neela -maxdepth 4 -iname "PRACTICAL_2" 2>/dev/null
+cp file_management.sh /mnt/c/Users/neela/OneDrive/Desktop/OS-LAB/PRACTICAL_2/
+ls /mnt/c/Users/neela/OneDrive/Desktop/OS-LAB/PRACTICAL_2/
+history | tail -n 90 | cut -c 8- > commands.txt
+cat commands.txt
+history | tail -n 90 | sed 's/^ *[0-9]* *//' > commands.txt

@@ -1,0 +1,37 @@
+Practical 1 - Basic Linux Commands
+sudo apt update
+sudo apt install ncal
+cal
+who
+whoami
+echo "Welcome to Operating Systems Lab"
+history
+pwd
+ls
+ls -l
+date
+ part 2:
+mkdir demo
+cd demo
+touch file1.txt
+echo "Hello Linux" > file1.txt
+cat file1.txt
+cp file1.txt file2.txt
+ls
+mv file2.txt newfile.txt
+ls
+rm newfile.txt
+cd ..
+rmdir demo
+part 3:
+echo "apple" > fruits.txt
+echo "banana" >> fruits.txt
+echo "mango" >> fruits.txt
+cat fruits.txt
+sort fruits.txt
+wc fruits.txt
+wc -l fruits.txt
+grep "apple" fruits.txt
+cat fruits.txt | sort
+ls | wc -l
+clear
